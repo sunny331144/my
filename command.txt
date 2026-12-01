@@ -1,2 +1,2 @@
-git config --global user.name  "sun"
+git config --global user.name  "sunyoung"
 git config --global user.email "sunyoung314@gmail.com"
